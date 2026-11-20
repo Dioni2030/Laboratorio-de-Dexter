@@ -1,0 +1,27 @@
+LABORATORIO DE DEXTER - PROTOTIPO 0.1
+
+Es una PWA para Android: no es un APK nativo.
+
+INSTALACIÓN
+1. Publicar los archivos de esta carpeta juntos en un alojamiento HTTPS (por ejemplo GitHub Pages o Netlify).
+2. Abrir la dirección HTTPS en Chrome para Android.
+3. Menú de Chrome > Añadir a pantalla de inicio / Instalar aplicación.
+4. Autorizar cámara cuando el navegador lo solicite.
+
+PRUEBA
+1. Capturar > seleccionar o fotografiar una página.
+2. Pulsar Transcribir imagen. La primera carga del motor OCR requiere internet.
+3. Revisar y corregir el texto.
+4. Añadir autor, fuente, categoría y guardar.
+5. Revisar Biblioteca y Memoria.
+6. Ajustes > Exportar respaldo regularmente.
+
+LIMITACIONES
+- OCR con Tesseract.js 5 (español): funciona mejor en texto impreso claro; escritura manuscrita no garantizada.
+- La primera descarga del motor y datos de idioma requiere internet.
+- Las notificaciones son internas, no aparecen fuera de la app.
+- Los datos se guardan en IndexedDB de ese navegador/dispositivo. No hay sincronización.
+- No abrir index.html con file://: se necesita HTTPS o localhost para instalación PWA.
+- El almacenamiento de fotografías completas puede agotar el espacio del navegador.
+
+VERSION 0.2: tema gris claro y botones Aprendido/Recuérdame en Biblioteca. Publica la carpeta completa en HTTPS.
