@@ -1,6 +1,1 @@
-Laboratorio de Dexter 0.4
-Actualiza los seis archivos en el mismo repositorio GitHub Pages. Exporta un respaldo antes. Se conserva la base IndexedDB anterior.
-Memoria: selecciona minutos, horas o días, modalidad y materia; guarda frecuencia. El contador funciona con la app abierta y recupera intervalos al regresar. No hay push Android. Hasta 100 intervalos recuperados por ejecución y 200 pendientes conservados.
-Estudio: importa TXT, DOCX o PDF con texto (PDF.js y Mammoth requieren internet para cargar), o pega anotaciones. Extrae fragmentos literales, revisa y guarda. PDF escaneado: usa Capturar. No genera preguntas ni resúmenes IA.
-OCR: conserva cámara, galería y preparación de imagen; muestra confianza estimada. No garantiza manuscritos.
-Prueba: guarda tres fragmentos, elige modo estudio, materia y 10 minutos, guarda frecuencia; cierra y vuelve tras 10 minutos. Comprueba pendientes y estados.
+Dexter 0.5. Sustituye los seis archivos en el mismo repositorio. Exporta respaldo antes. Recorte táctil, giro, zoom y OCR con varios modos. El OCR requiere internet para cargar sus recursos. Prueba en Android pendiente.
